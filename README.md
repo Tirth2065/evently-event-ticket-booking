@@ -124,7 +124,7 @@ Send protected API requests with `Authorization: Bearer <access_token>`. Invalid
 - [x] Setup and run instructions and the required AI usage section.
 - [x] Save desktop and mobile application screenshots in `screenshots/` and embed them here.
 - [x] Prompt-history copy in `prompts/`.
-- [ ] Create a public repository or Git bundle when ready to submit.
+- [x] Create and verify the local Git bundle [`tirth2065.bundle`](tirth2065.bundle).
 - [ ] Upload the chosen repository or bundle through the assessment's submission form by **13 December 2026, 10:00 PM IST**.
 
-This workspace is intentionally not a Git repository, per the project owner's instruction.
+The project has a local Git history. It has not been pushed to GitHub because this session could not access Chrome or connect GitHub.
